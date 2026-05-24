@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcards - Direito Administrativo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Flashcards - Direito Administrativo</h1>
+            <p class="subtitle">Aula 00 - Regime Jurídico e Princípios Administrativos</p>
+        </header>
+
+        <div class="controls">
+            <div class="filter-section">
+                <label for="categoryFilter">Filtrar por categoria:</label>
+                <select id="categoryFilter">
+                    <option value="">Todas as categorias</option>
+                </select>
+            </div>
+            
+            <div class="button-group">
+                <button id="shuffleBtn" class="btn btn-secondary">🔀 Embaralhar</button>
+                <button id="resetBtn" class="btn btn-secondary">↺ Resetar Progresso</button>
+            </div>
+        </div>
+
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+            <span class="progress-text" id="progressText">0 / 0</span>
+        </div>
+
+        <div class="flashcard-container">
+            <div class="flashcard" id="flashcard">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <p id="frontText">Carregando...</p>
+                    </div>
+                    <div class="flashcard-back">
+                        <p id="backText">Clique para ver a resposta</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-info">
+                <span id="cardNumber">1 / 116</span>
+                <span id="categoryBadge" class="category-badge"></span>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button id="prevBtn" class="btn btn-nav">← Anterior</button>
+            <button id="toggleBtn" class="btn btn-primary">Ver Resposta</button>
+            <button id="nextBtn" class="btn btn-nav">Próximo →</button>
+        </div>
+
+        <div class="status-buttons">
+            <button id="difficultBtn" class="btn btn-status btn-difficult" title="Difícil">
+                <span class="icon">⚠️</span>
+                <span class="label">Difícil</span>
+            </button>
+            <button id="normalBtn" class="btn btn-status btn-normal" title="Normal">
+                <span class="icon">✓</span>
+                <span class="label">Normal</span>
+            </button>
+            <button id="easyBtn" class="btn btn-status btn-easy" title="Fácil">
+                <span class="icon">✓✓</span>
+                <span class="label">Fácil</span>
+            </button>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-label">Fácil:</span>
+                <span class="stat-value" id="easyCount">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Normal:</span>
+                <span class="stat-value" id="normalCount">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Difícil:</span>
+                <span class="stat-value" id="difficultCount">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Não respondido:</span>
+                <span class="stat-value" id="unansweredCount">0</span>
+            </div>
+        </div>
+
+        <div class="favorites-section">
+            <h3>⭐ Meus Favoritos</h3>
+            <div id="favoritesList" class="favorites-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

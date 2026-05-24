@@ -1,0 +1,698 @@
+[
+  {
+    "id": 1,
+    "category": "REGIME JURÍDICO ADMINISTRATIVO",
+    "front": "O que é regime jurídico?",
+    "back": "Conjunto de normas que disciplina determinada relação jurídica."
+  },
+  {
+    "id": 2,
+    "category": "REGIME JURÍDICO ADMINISTRATIVO",
+    "front": "O que é regime jurídico administrativo?",
+    "back": "Conjunto de prerrogativas e sujeições especiais aplicáveis à Administração Pública."
+  },
+  {
+    "id": 3,
+    "category": "REGIME JURÍDICO ADMINISTRATIVO",
+    "front": "Quais são os pilares do regime jurídico administrativo?",
+    "back": "Supremacia do interesse público e indisponibilidade do interesse público."
+  },
+  {
+    "id": 4,
+    "category": "REGIME JURÍDICO ADMINISTRATIVO",
+    "front": "O que é supremacia do interesse público?",
+    "back": "Predominância do interesse coletivo sobre o interesse privado."
+  },
+  {
+    "id": 5,
+    "category": "REGIME JURÍDICO ADMINISTRATIVO",
+    "front": "O que é indisponibilidade do interesse público?",
+    "back": "O administrador não é dono da coisa pública e só pode atuar nos limites da lei."
+  },
+  {
+    "id": 6,
+    "category": "REGIME JURÍDICO ADMINISTRATIVO",
+    "front": "O que são prerrogativas administrativas?",
+    "back": "Poderes especiais conferidos à Administração para satisfação do interesse público."
+  },
+  {
+    "id": 7,
+    "category": "REGIME JURÍDICO ADMINISTRATIVO",
+    "front": "O que são sujeições administrativas?",
+    "back": "Limitações impostas à Administração para proteção do interesse público e dos administrados."
+  },
+  {
+    "id": 8,
+    "category": "REGIME JURÍDICO ADMINISTRATIVO",
+    "front": "O que caracteriza o regime jurídico de direito público?",
+    "back": "Verticalidade das relações e superioridade estatal."
+  },
+  {
+    "id": 9,
+    "category": "REGIME JURÍDICO ADMINISTRATIVO",
+    "front": "O que caracteriza o regime jurídico de direito privado?",
+    "back": "Horizontalidade e igualdade jurídica entre as partes."
+  },
+  {
+    "id": 10,
+    "category": "REGIME JURÍDICO ADMINISTRATIVO",
+    "front": "Empresas estatais exploradoras de atividade econômica submetem-se predominantemente a qual regime?",
+    "back": "Regime jurídico de direito privado."
+  },
+  {
+    "id": 11,
+    "category": "REGIME JURÍDICO ADMINISTRATIVO",
+    "front": "Mesmo atuando sob direito privado, a Administração continua sujeita a normas de direito público?",
+    "back": "Sim."
+  },
+  {
+    "id": 12,
+    "category": "REGIME JURÍDICO ADMINISTRATIVO",
+    "front": "Qual dispositivo prevê que empresas estatais exploradoras de atividade econômica submetem-se ao regime das empresas privadas?",
+    "back": "Art. 173, §1º, II, da Constituição Federal."
+  },
+  {
+    "id": 13,
+    "category": "PRINCÍPIOS ADMINISTRATIVOS — VISÃO GERAL",
+    "front": "Quais são os princípios expressos da Administração Pública previstos no art. 37 da CF?",
+    "back": "Legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE)."
+  },
+  {
+    "id": 14,
+    "category": "PRINCÍPIOS ADMINISTRATIVOS — VISÃO GERAL",
+    "front": "O que significa LIMPE?",
+    "back": "Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência."
+  },
+  {
+    "id": 15,
+    "category": "PRINCÍPIOS ADMINISTRATIVOS — VISÃO GERAL",
+    "front": "Os princípios do art. 37 aplicam-se a quais entes?",
+    "back": "Administração direta e indireta de todos os Poderes e entes federativos."
+  },
+  {
+    "id": 16,
+    "category": "PRINCÍPIOS ADMINISTRATIVOS — VISÃO GERAL",
+    "front": "O que são princípios implícitos?",
+    "back": "Princípios não previstos expressamente na CF, mas reconhecidos pela doutrina e jurisprudência."
+  },
+  {
+    "id": 17,
+    "category": "PRINCÍPIOS ADMINISTRATIVOS — VISÃO GERAL",
+    "front": "Cite princípios implícitos importantes.",
+    "back": "Supremacia do interesse público, finalidade, razoabilidade, proporcionalidade e segurança jurídica."
+  },
+  {
+    "id": 18,
+    "category": "PRINCÍPIOS ADMINISTRATIVOS — VISÃO GERAL",
+    "front": "Existe hierarquia entre princípios administrativos?",
+    "back": "Não."
+  },
+  {
+    "id": 19,
+    "category": "PRINCÍPIOS ADMINISTRATIVOS — VISÃO GERAL",
+    "front": "Como se resolve conflito entre princípios?",
+    "back": "Pela ponderação no caso concreto."
+  },
+  {
+    "id": 20,
+    "category": "PRINCÍPIOS ADMINISTRATIVOS — VISÃO GERAL",
+    "front": "Qual a diferença entre regras e princípios?",
+    "back": "Regras aplicam-se no modelo tudo-ou-nada; princípios admitem ponderação."
+  },
+  {
+    "id": 21,
+    "category": "PRINCÍPIO DA LEGALIDADE",
+    "front": "O que significa legalidade para a Administração Pública?",
+    "back": "Só pode agir quando houver autorização ou determinação legal."
+  },
+  {
+    "id": 22,
+    "category": "PRINCÍPIO DA LEGALIDADE",
+    "front": "O que significa legalidade para os particulares?",
+    "back": "Podem fazer tudo que a lei não proíbe."
+  },
+  {
+    "id": 23,
+    "category": "PRINCÍPIO DA LEGALIDADE",
+    "front": "Qual princípio rege os particulares?",
+    "back": "Autonomia da vontade."
+  },
+  {
+    "id": 24,
+    "category": "PRINCÍPIO DA LEGALIDADE",
+    "front": "Qual princípio rege a Administração?",
+    "back": "Estrita legalidade."
+  },
+  {
+    "id": 25,
+    "category": "PRINCÍPIO DA LEGALIDADE",
+    "front": "A Administração pode agir sem previsão legal?",
+    "back": "Não."
+  },
+  {
+    "id": 26,
+    "category": "PRINCÍPIO DA LEGALIDADE",
+    "front": "Regulamentos podem criar direitos e obrigações novos?",
+    "back": "Não."
+  },
+  {
+    "id": 27,
+    "category": "PRINCÍPIO DA LEGALIDADE",
+    "front": "O que é reserva legal?",
+    "back": "Exigência constitucional de lei formal para determinadas matérias."
+  },
+  {
+    "id": 28,
+    "category": "PRINCÍPIO DA LEGALIDADE",
+    "front": "O que é juridicidade?",
+    "back": "Submissão da Administração a todo o ordenamento jurídico, e não apenas à lei."
+  },
+  {
+    "id": 29,
+    "category": "PRINCÍPIO DA LEGALIDADE",
+    "front": "O princípio da juridicidade amplia qual princípio?",
+    "back": "Legalidade."
+  },
+  {
+    "id": 30,
+    "category": "PRINCÍPIO DA LEGALIDADE",
+    "front": "Cite exceções excepcionais ao princípio da legalidade.",
+    "back": "Medida provisória, estado de defesa e estado de sítio."
+  },
+  {
+    "id": 31,
+    "category": "PRINCÍPIO DA LEGALIDADE",
+    "front": "O que é medida provisória?",
+    "back": "Ato normativo com força de lei editado pelo Presidente da República em casos de relevância e urgência."
+  },
+  {
+    "id": 32,
+    "category": "PRINCÍPIO DA LEGALIDADE",
+    "front": "O estado de defesa restringe direitos fundamentais?",
+    "back": "Sim."
+  },
+  {
+    "id": 33,
+    "category": "PRINCÍPIO DA LEGALIDADE",
+    "front": "O estado de sítio é mais grave que o estado de defesa?",
+    "back": "Sim."
+  },
+  {
+    "id": 34,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "Quais os cinco sentidos da impessoalidade?",
+    "back": "Finalidade, validade dos atos do agente de fato, igualdade, vedação de promoção pessoal e impedimento/suspeição."
+  },
+  {
+    "id": 35,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "O que é finalidade em sentido amplo?",
+    "back": "Busca do interesse público."
+  },
+  {
+    "id": 36,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "O que é finalidade em sentido estrito?",
+    "back": "Atendimento da finalidade específica prevista em lei."
+  },
+  {
+    "id": 37,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "O que é desvio de finalidade?",
+    "back": "Uso do ato administrativo para finalidade diferente da prevista em lei."
+  },
+  {
+    "id": 38,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "Qual a consequência do desvio de finalidade?",
+    "back": "Nulidade do ato."
+  },
+  {
+    "id": 39,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "O que é agente de fato?",
+    "back": "Pessoa irregularmente investida em função pública."
+  },
+  {
+    "id": 40,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "Os atos do agente de fato são válidos?",
+    "back": "Sim, especialmente perante terceiros de boa-fé."
+  },
+  {
+    "id": 41,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "Concurso público decorre de qual aspecto da impessoalidade?",
+    "back": "Igualdade/isonomia."
+  },
+  {
+    "id": 42,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "Licitação decorre de qual aspecto da impessoalidade?",
+    "back": "Igualdade/isonomia."
+  },
+  {
+    "id": 43,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "O que é vedação de promoção pessoal?",
+    "back": "Proibição de uso da publicidade oficial para autopromoção de autoridades ou servidores."
+  },
+  {
+    "id": 44,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "Onde está prevista a vedação de promoção pessoal?",
+    "back": "Art. 37, §1º, da CF."
+  },
+  {
+    "id": 45,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "Promoção pessoal viola quais princípios?",
+    "back": "Impessoalidade, moralidade e legalidade."
+  },
+  {
+    "id": 46,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "O que é nepotismo?",
+    "back": "Nomeação de parentes para cargos em comissão ou funções de confiança."
+  },
+  {
+    "id": 47,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "Nepotismo viola quais princípios?",
+    "back": "Impessoalidade, moralidade, igualdade e eficiência."
+  },
+  {
+    "id": 48,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "Qual súmula do STF trata do nepotismo?",
+    "back": "Súmula Vinculante 13."
+  },
+  {
+    "id": 49,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "Até qual grau a SV 13 proíbe nepotismo?",
+    "back": "Até o terceiro grau."
+  },
+  {
+    "id": 50,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "O que é nepotismo cruzado?",
+    "back": "Troca recíproca de nomeações entre autoridades para beneficiar parentes."
+  },
+  {
+    "id": 51,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "A SV 13 aplica-se automaticamente a cargos políticos?",
+    "back": "Não. Deve-se analisar caso a caso."
+  },
+  {
+    "id": 52,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "Quando haverá nepotismo em cargo político?",
+    "back": "Quando houver ausência de qualificação técnica ou fraude/troca de favores."
+  },
+  {
+    "id": 53,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "O que é partidarismo administrativo?",
+    "back": "Uso excessivo de interesses partidários na atuação estatal."
+  },
+  {
+    "id": 54,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "Partidarismo configura qual vício?",
+    "back": "Desvio de poder."
+  },
+  {
+    "id": 55,
+    "category": "PRINCÍPIO DA IMPESSOALIDADE",
+    "front": "O que são impedimento e suspeição?",
+    "back": "Hipóteses de afastamento de autoridade sem imparcialidade."
+  },
+  {
+    "id": 56,
+    "category": "INTERESSE PÚBLICO",
+    "front": "O que é interesse público primário?",
+    "back": "Interesse da coletividade."
+  },
+  {
+    "id": 57,
+    "category": "INTERESSE PÚBLICO",
+    "front": "O que é interesse público secundário?",
+    "back": "Interesse do Estado como pessoa jurídica."
+  },
+  {
+    "id": 58,
+    "category": "INTERESSE PÚBLICO",
+    "front": "Qual interesse justifica restrições aos particulares?",
+    "back": "Interesse público primário."
+  },
+  {
+    "id": 59,
+    "category": "INTERESSE PÚBLICO",
+    "front": "O interesse público secundário pode justificar limitações aos indivíduos?",
+    "back": "Não."
+  },
+  {
+    "id": 60,
+    "category": "PRINCÍPIO DA MORALIDADE",
+    "front": "O que exige o princípio da moralidade?",
+    "back": "Conduta ética, honesta, proba e de boa-fé."
+  },
+  {
+    "id": 61,
+    "category": "PRINCÍPIO DA MORALIDADE",
+    "front": "Um ato pode ser legal e imoral?",
+    "back": "Sim."
+  },
+  {
+    "id": 62,
+    "category": "PRINCÍPIO DA MORALIDADE",
+    "front": "A moralidade possui autonomia em relação à legalidade?",
+    "back": "Sim."
+  },
+  {
+    "id": 63,
+    "category": "PRINCÍPIO DA MORALIDADE",
+    "front": "O ato imoral pode ser anulado judicialmente?",
+    "back": "Sim."
+  },
+  {
+    "id": 64,
+    "category": "PRINCÍPIO DA MORALIDADE",
+    "front": "O que é improbidade administrativa?",
+    "back": "Conduta desonesta ou imoral no exercício da função pública."
+  },
+  {
+    "id": 65,
+    "category": "PRINCÍPIO DA MORALIDADE",
+    "front": "Qual ação combate ato lesivo à moralidade administrativa?",
+    "back": "Ação popular."
+  },
+  {
+    "id": 66,
+    "category": "PRINCÍPIO DA MORALIDADE",
+    "front": "O que é probidade administrativa?",
+    "back": "Honestidade e integridade na atuação pública."
+  },
+  {
+    "id": 67,
+    "category": "PRINCÍPIO DA MORALIDADE",
+    "front": "A moralidade aplica-se apenas aos agentes públicos?",
+    "back": "Não. Também alcança particulares que se relacionam com a Administração."
+  },
+  {
+    "id": 68,
+    "category": "PRINCÍPIO DA MORALIDADE",
+    "front": "Formação de cartel em licitação viola qual princípio?",
+    "back": "Moralidade."
+  },
+  {
+    "id": 69,
+    "category": "PRINCÍPIO DA MORALIDADE",
+    "front": "Cite os três sentidos da moralidade segundo Gustavo Barchet.",
+    "back": "Atuação ética, concretização dos valores da lei e observância dos costumes administrativos."
+  },
+  {
+    "id": 70,
+    "category": "PRINCÍPIO DA MORALIDADE",
+    "front": "A imoralidade depende da intenção do agente?",
+    "back": "Não."
+  },
+  {
+    "id": 71,
+    "category": "PRINCÍPIO DA MORALIDADE",
+    "front": "Qual entendimento do STF fundamenta a vedação do nepotismo?",
+    "back": "Aplicação direta dos princípios constitucionais do art. 37 da CF."
+  },
+  {
+    "id": 72,
+    "category": "PRINCÍPIO DA MORALIDADE",
+    "front": "O nepotismo foi incorporado expressamente à Lei de Improbidade por qual lei?",
+    "back": "Lei 14.230/2021."
+  },
+  {
+    "id": 73,
+    "category": "PRINCÍPIO DA PUBLICIDADE",
+    "front": "Quais os dois sentidos da publicidade?",
+    "back": "Publicação oficial para eficácia e transparência administrativa."
+  },
+  {
+    "id": 74,
+    "category": "PRINCÍPIO DA PUBLICIDADE",
+    "front": "Publicidade é requisito de validade do ato?",
+    "back": "Não. É requisito de eficácia."
+  },
+  {
+    "id": 75,
+    "category": "PRINCÍPIO DA PUBLICIDADE",
+    "front": "Quais atos precisam de publicação oficial?",
+    "back": "Atos gerais, externos ou que impliquem ônus ao patrimônio público."
+  },
+  {
+    "id": 76,
+    "category": "PRINCÍPIO DA PUBLICIDADE",
+    "front": "O que é transparência ativa?",
+    "back": "Divulgação espontânea de informações pela Administração."
+  },
+  {
+    "id": 77,
+    "category": "PRINCÍPIO DA PUBLICIDADE",
+    "front": "O que é transparência passiva?",
+    "back": "Fornecimento de informações mediante solicitação."
+  },
+  {
+    "id": 78,
+    "category": "PRINCÍPIO DA PUBLICIDADE",
+    "front": "Qual lei regulamenta o acesso à informação?",
+    "back": "Lei 12.527/2011 (LAI)."
+  },
+  {
+    "id": 79,
+    "category": "PRINCÍPIO DA PUBLICIDADE",
+    "front": "Publicidade é regra ou exceção?",
+    "back": "Regra."
+  },
+  {
+    "id": 80,
+    "category": "PRINCÍPIO DA PUBLICIDADE",
+    "front": "Sigilo é regra ou exceção?",
+    "back": "Exceção."
+  },
+  {
+    "id": 81,
+    "category": "PRINCÍPIO DA PUBLICIDADE",
+    "front": "Quais informações podem permanecer sigilosas?",
+    "back": "Dados pessoais e informações essenciais à segurança da sociedade e do Estado."
+  },
+  {
+    "id": 82,
+    "category": "PRINCÍPIO DA PUBLICIDADE",
+    "front": "O STF permite divulgação da remuneração dos servidores?",
+    "back": "Sim."
+  },
+  {
+    "id": 83,
+    "category": "PRINCÍPIO DA PUBLICIDADE",
+    "front": "O CPF completo do servidor pode ser divulgado?",
+    "back": "Não."
+  },
+  {
+    "id": 84,
+    "category": "PRINCÍPIO DA PUBLICIDADE",
+    "front": "Qual o objetivo principal da publicidade administrativa?",
+    "back": "Controle social da Administração."
+  },
+  {
+    "id": 85,
+    "category": "PRINCÍPIO DA EFICIÊNCIA",
+    "front": "Quando o princípio da eficiência foi incluído na CF?",
+    "back": "Pela EC 19/1998."
+  },
+  {
+    "id": 86,
+    "category": "PRINCÍPIO DA EFICIÊNCIA",
+    "front": "O que exige o princípio da eficiência?",
+    "back": "Melhor resultado possível com menor custo e qualidade adequada."
+  },
+  {
+    "id": 87,
+    "category": "PRINCÍPIO DA EFICIÊNCIA",
+    "front": "Quais os dois aspectos da eficiência segundo Maria Sylvia Di Pietro?",
+    "back": "Melhor atuação do agente e melhor organização administrativa."
+  },
+  {
+    "id": 88,
+    "category": "PRINCÍPIO DA EFICIÊNCIA",
+    "front": "O princípio da eficiência relaciona-se a qual modelo administrativo?",
+    "back": "Administração gerencial."
+  },
+  {
+    "id": 89,
+    "category": "PRINCÍPIO DA EFICIÊNCIA",
+    "front": "A administração gerencial prioriza controle por quê?",
+    "back": "Resultados."
+  },
+  {
+    "id": 90,
+    "category": "PRINCÍPIO DA EFICIÊNCIA",
+    "front": "O princípio da eficiência permite desrespeitar a legalidade?",
+    "back": "Não."
+  },
+  {
+    "id": 91,
+    "category": "PRINCÍPIO DA EFICIÊNCIA",
+    "front": "Eficiência significa apenas redução de custos?",
+    "back": "Não. Também envolve qualidade e rapidez."
+  },
+  {
+    "id": 92,
+    "category": "PRINCÍPIO DA EFICIÊNCIA",
+    "front": "O que é avaliação especial de desempenho?",
+    "back": "Requisito para aquisição da estabilidade do servidor."
+  },
+  {
+    "id": 93,
+    "category": "PRINCÍPIO DA EFICIÊNCIA",
+    "front": "A EC 109/2021 reforçou qual aspecto da eficiência?",
+    "back": "Avaliação de políticas públicas e foco em resultados."
+  },
+  {
+    "id": 94,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "O que é princípio da finalidade?",
+    "back": "Todo ato administrativo deve buscar o interesse público e a finalidade prevista em lei."
+  },
+  {
+    "id": 95,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "O que é princípio da segurança jurídica?",
+    "back": "Proteção da estabilidade das relações jurídicas e da confiança legítima."
+  },
+  {
+    "id": 96,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "O que é princípio da razoabilidade?",
+    "back": "Exigência de atuação lógica, coerente e sensata da Administração."
+  },
+  {
+    "id": 97,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "O que é princípio da proporcionalidade?",
+    "back": "Adequação entre meios utilizados e finalidade buscada."
+  },
+  {
+    "id": 98,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "Quais são os elementos clássicos da proporcionalidade?",
+    "back": "Adequação, necessidade e proporcionalidade em sentido estrito."
+  },
+  {
+    "id": 99,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "O que significa adequação na proporcionalidade?",
+    "back": "O meio utilizado deve ser apto ao fim pretendido."
+  },
+  {
+    "id": 100,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "O que significa necessidade na proporcionalidade?",
+    "back": "Deve-se usar o meio menos gravoso possível."
+  },
+  {
+    "id": 101,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "O que significa proporcionalidade em sentido estrito?",
+    "back": "Equilíbrio entre benefícios e prejuízos da medida."
+  },
+  {
+    "id": 102,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "O que é princípio da autotutela?",
+    "back": "Poder da Administração de rever seus próprios atos."
+  },
+  {
+    "id": 103,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "Quais súmulas do STF tratam da autotutela?",
+    "back": "Súmulas 346 e 473."
+  },
+  {
+    "id": 104,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "O que dispõe a Súmula 346 do STF?",
+    "back": "A Administração pode declarar a nulidade dos próprios atos."
+  },
+  {
+    "id": 105,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "O que dispõe a Súmula 473 do STF?",
+    "back": "A Administração pode anular atos ilegais e revogar atos inconvenientes ou inoportunos."
+  },
+  {
+    "id": 106,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "Qual a diferença entre anulação e revogação?",
+    "back": "Anulação ocorre por ilegalidade; revogação por conveniência e oportunidade."
+  },
+  {
+    "id": 107,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "O que é princípio da continuidade do serviço público?",
+    "back": "Os serviços públicos não devem sofrer interrupção indevida."
+  },
+  {
+    "id": 108,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "O que é princípio da motivação?",
+    "back": "Dever de indicar fundamentos de fato e de direito dos atos administrativos."
+  },
+  {
+    "id": 109,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "A motivação integra a validade do ato administrativo?",
+    "back": "Sim."
+  },
+  {
+    "id": 110,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "O que é princípio da especialidade?",
+    "back": "Entidades da administração indireta devem atuar dentro de suas finalidades específicas."
+  },
+  {
+    "id": 111,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "O que é princípio da presunção de legitimidade?",
+    "back": "Presume-se que os atos administrativos são legais e verdadeiros até prova em contrário."
+  },
+  {
+    "id": 112,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "A presunção de legitimidade é absoluta?",
+    "back": "Não. É relativa (juris tantum)."
+  },
+  {
+    "id": 113,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "O que é princípio da continuidade?",
+    "back": "Serviços públicos essenciais não podem parar injustificadamente."
+  },
+  {
+    "id": 114,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "O que é princípio da tutela?",
+    "back": "Controle exercido pela Administração direta sobre a indireta."
+  },
+  {
+    "id": 115,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "Tutela é sinônimo de hierarquia?",
+    "back": "Não."
+  },
+  {
+    "id": 116,
+    "category": "PRINCÍPIOS IMPLÍCITOS",
+    "front": "O que é princípio da especialidade na administração indireta?",
+    "back": "Cada entidade atua dentro de sua finalidade legal específica."
+  }
+]
